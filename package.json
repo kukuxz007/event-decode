@@ -1,7 +1,7 @@
 {
   "name": "event-decode",
-  "version": "1.0.0",
-  "description": "A utility library for decoding Ethereum smart contract events from transaction logs using Web3.js",
+  "version": "1.0.1",
+  "description": "🔍 以太坊智能合约事件解码工具库 - 支持从交易日志中解析和解码智能合约事件，基于Web3.js构建，提供完整的ABI事件解析功能",
   "main": "index.js",
   "keywords": [
     "ethereum",
@@ -10,27 +10,60 @@
     "decode",
     "blockchain",
     "smart-contract",
-    "abi"
+    "abi",
+    "transaction",
+    "logs",
+    "solidity",
+    "defi",
+    "erc20",
+    "erc721",
+    "event-parser",
+    "ethereum-events"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": {
+    "name": "kukuxz007",
+    "email": "kukuxz007@gmail.com",
+    "url": "https://github.com/kukuxz007"
+  },
   "license": "MIT",
   "type": "commonjs",
   "scripts": {
     "test": "node test.js",
-    "prepublishOnly": "npm test"
+    "start": "node index.js",
+    "prepublishOnly": "npm test",
+    "lint": "echo 'Linting not configured'",
+    "build": "echo 'No build step required'"
   },
   "dependencies": {
     "web3": "^4.15.0"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
   },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/event-decode.git"
+    "url": "https://github.com/kukuxz007/event-decode.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/event-decode/issues"
+    "url": "https://github.com/kukuxz007/event-decode/issues"
   },
-  "homepage": "https://github.com/yourusername/event-decode#readme"
+  "homepage": "https://github.com/kukuxz007/event-decode#readme",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/kukuxz007"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
