@@ -1,6 +1,6 @@
 {
   "name": "event-decode",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "🔍 以太坊智能合约事件解码工具库 - 支持从交易日志中解析和解码智能合约事件，基于Web3.js构建，提供完整的ABI事件解析功能",
   "main": "index.js",
   "keywords": [

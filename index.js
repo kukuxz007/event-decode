@@ -153,6 +153,7 @@ function decodeSingleEvent(allABI, topics, data) {
     }
     // console.log(Object.keys(convertedEvent.decodedData));
     convertedEvent.decodedData = filteredData;
+    decodedEvent.decodedData = filteredData
     console.log(JSON.stringify(convertedEvent, null, 2));
   }
 
