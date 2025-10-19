@@ -1,0 +1,36 @@
+{
+  "name": "event-decode",
+  "version": "1.0.0",
+  "description": "A utility library for decoding Ethereum smart contract events from transaction logs using Web3.js",
+  "main": "index.js",
+  "keywords": [
+    "ethereum",
+    "web3",
+    "event",
+    "decode",
+    "blockchain",
+    "smart-contract",
+    "abi"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "web3": "^4.15.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/event-decode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/event-decode/issues"
+  },
+  "homepage": "https://github.com/yourusername/event-decode#readme"
+}
